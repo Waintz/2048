@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2048 Игра</title>
+    <meta
+      name="description"
+      content="Классическая игра 2048 онлайн. Набирайте очки и получайте удовольствие!"
+    />
+    <meta
+      name="keywords"
+      content="2048, онлайн игра, аркада, пазл, игры бесплатно"
+    />
+    <meta name="author" content="Владислав Згонник" />
+    <meta name="robots" content="index, follow" />
+
+    <link rel="icon" href="images/favicon.ico" />
+
+    <meta property="og:title" content="2048 — игра онлайн" />
+    <meta
+      property="og:description"
+      content="Классическая игра 2048 онлайн. Набирайте очки и получайте удовольствие!"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="./images/favicon.ico" />
+    <style>
+      body {
+        background-color: #faf8ef;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+      }
+
+      h1 {
+        color: #776e65;
+        font-family: "Clear Sans", "Helvetica Neue", Arial, sans-serif;
+      }
+
+      h2 {
+        color: #fff;
+        margin: 5px 15px;
+      }
+
+      #game-canvas {
+        border-radius: 15px;
+        border: 10px solid #9c8b7c;
+        background-color: #bdac97;
+      }
+
+      .game-container {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+      }
+
+      .cell-number-merge {
+        width: 100px;
+        height: 100px;
+        border-radius: 15px;
+        border: 10px solid #9c8b7c;
+      }
+
+      .score-box {
+        background-color: #8c7063;
+        border-radius: 10px;
+      }
+
+      .score-container {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+
+      #new-game-button {
+        background-color: #9c8b7c;
+        border: none;
+        border-radius: 10px;
+        color: #fff;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      #new-game-button:hover {
+        background-color: #8c7063;
+      }
+
+      #new-game-button:active {
+        background-color: #7a5e4e;
+      }
+
+      footer {
+        margin-top: 50px;
+        font-size: 14px;
+        color: #6b7280;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>2048</h1>
+    </header>
+    <main class="game-container">
+      <div class="score-container">
+        <div class="score-box">
+          <h2>Points: <span id="score-points">0</span></h2>
+        </div>
+        <div class="score-box">
+          <h2>Record: <span id="score-record">0</span></h2>
+        </div>
+      </div>
+      <canvas id="game-canvas" width="400" height="400"></canvas>
+      <button id="new-game-button">Начать новую игру</button>
+    </main>
+
+    <footer class="mt-4 text-sm text-gray-500">
+      © 2025 2048. Владислав Згонник.
+    </footer>
+
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
